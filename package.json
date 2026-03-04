@@ -1,0 +1,17 @@
+{
+  "name": "lsb-platform-project",
+  "version": "1.0.0",
+  "description": "Local Services Booking Platform",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Mohammed Zahed",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1"
+  }
+}
